@@ -24,7 +24,6 @@ async def on_ready():
     except Exception as e:
         print(f"同步斜線指令失敗: {e}")
 async def load_extensions():
-    await bot.load_extension("cogs.basic")
     await bot.load_extension("cogs.tts")
 
 async def main():
